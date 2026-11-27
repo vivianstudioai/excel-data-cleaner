@@ -1,38 +1,38 @@
 id,name,email,phone,city,order_date,amount
-1001, LAYLA IBRAHIM ,layla1@Example.com ,01018159083,cairo,13/11/2026,EGP 7204.50
+1001, LAYLA IBRAHIM ,layla1@Example.com ,01018159083,cairo,13/11/2026,$7204.50
 1002, khaled adel ,khaled2@Example.com ,01039099603,Alex,02/10/2026,2281
 1003, Youssef IBRAHIM ,youssef3@Example.com ,+201035181909,alexandria,4-10-26,"7,895"
 1004, Dina Nasser ,dina4@Example.com ,01112319487,CAIRO ,12/05/2026,
 1005, LAYLA IBRAHIM ,layla5@Example.com ,01111895559,cairo,16/07/2026,1226
-1006, Youssef Nasser ,youssef6@Example.com ,01050752917,alexandria,2026-12-10,EGP 4809.50
-1007, hany Nasser ,hany7@Example.com ,010 6842 6846,CAIRO ,2026-03-03,EGP 3880.50
+1006, Youssef Nasser ,youssef6@Example.com ,01050752917,alexandria,2026-12-10,$4809.50
+1007, hany Nasser ,hany7@Example.com ,010 6842 6846,CAIRO ,2026-03-03,$3880.50
 1008, omar  Mostafa ,omar8@Example.com ,010 2440 2685,alexandria,1-8-26,
-1009, hany adel ,,010 6031 3721,Alex,4-8-26,EGP 1777.50
+1009, hany adel ,,010 6031 3721,Alex,4-8-26,$1777.50
 1010, SARA Fathy ,sara10@Example.com ,01113962459,alexandria,20/01/2026,
 1011, Youssef Ali  ,youssef11@Example.com ,010 5472 8038,giza,5-2-26,"1,876"
 1012, SARA samir ,sara12@Example.com ,+201053888539,Giza,17/06/2026,
 1013, ahmed hassan ,ahmed13@Example.com ,+201043957551,CAIRO ,2026-05-26,"8,301"
 1014, Nour hassan ,nour14@Example.com ,01011637265,giza,2026-11-16,6585
-1014, Mona IBRAHIM ,mona15@Example.com ,+201097299752,alexandria,05/01/2026,EGP 333.50
+1014, Mona IBRAHIM ,mona15@Example.com ,+201097299752,alexandria,05/01/2026,$333.50
 1016, omar  Mostafa ,omar16@Example.com ,+201048395486,Cairo,01/05/2026,
 1017, khaled IBRAHIM ,khaled17@Example.com ,+201080729022,giza,18-3-26,"9,163"
-1018, khaled Nasser ,,01003340187,giza,26-2-26,EGP 7362.50
+1018, khaled Nasser ,,01003340187,giza,26-2-26,$7362.50
 1019, Youssef Nasser ,youssef19@Example.com ,01118384837,giza,2026-09-17,2092
-1020, omar  adel ,omar20@Example.com ,+201041252427,CAIRO ,3-4-26,EGP 6625.50
+1020, omar  adel ,omar20@Example.com ,+201041252427,CAIRO ,3-4-26,$6625.50
 1021, hany adel ,hany21@Example.com ,01115515058,Alex,11/07/2026,"6,629"
 1022, SARA Ali  ,sara22@Example.com ,010 1440 2426,giza,26/04/2026,
 1023, LAYLA Ali  ,layla23@Example.com ,+201026140141,Giza,9-1-26,1191
-1024, khaled adel ,khaled24@Example.com ,+201008312402,Giza,09/10/2026,EGP 5097.50
+1024, khaled adel ,khaled24@Example.com ,+201008312402,Giza,09/10/2026,$5097.50
 1025, Nour IBRAHIM ,nour25@Example.com ,01114000883,giza,09/06/2026,
-1026, Nour adel ,nour26@Example.com ,+201033532650,cairo,17-5-26,EGP 1258.50
+1026, Nour adel ,nour26@Example.com ,+201033532650,cairo,17-5-26,$1258.50
 1027, SARA adel ,,010 4934 0722,Alex,28-9-26,"5,472"
 1028, LAYLA Mostafa ,layla28@Example.com ,+201052056174,Cairo,02/05/2026,"1,193"
 1029, SARA IBRAHIM ,sara29@Example.com ,+201060443198,giza,13/10/2026,"8,253"
 1029, Dina IBRAHIM ,dina30@Example.com ,+201068288909,cairo,2-12-26,"1,236"
 1031, hany Nasser ,hany31@Example.com ,01008374071,Cairo,18-1-26,8717
 1032, Youssef Mostafa ,youssef32@Example.com ,+201077617409,Alex,24/04/2026,"6,360"
-1033, Dina IBRAHIM ,dina33@Example.com ,01117413748,Giza,01/08/2026,EGP 7740.50
-1034, SARA Nasser ,sara34@Example.com ,01018746331,Alex,2026-05-01,EGP 8686.50
+1033, Dina IBRAHIM ,dina33@Example.com ,01117413748,Giza,01/08/2026,$7740.50
+1034, SARA Nasser ,sara34@Example.com ,01018746331,Alex,2026-05-01,$8686.50
 1035, khaled samir ,khaled35@Example.com ,01113776020,alexandria,2026-12-04,"3,526"
 1036, LAYLA Ali  ,,010 5561 3044,Giza,27/06/2026,1164
 1037, hany samir ,hany37@Example.com ,010 1042 3468,Alex,2026-01-28,
@@ -40,9 +40,9 @@ id,name,email,phone,city,order_date,amount
 1039, Youssef samir ,youssef39@Example.com ,+201047861221,Giza,13/11/2026,
 1040, Nour adel ,nour40@Example.com ,010 3125 8153,alexandria,05/09/2026,
 1041, hany Mostafa ,hany41@Example.com ,+201007495288,giza,2026-05-13,
-1042, Nour adel ,nour42@Example.com ,01110679701,CAIRO ,10/01/2026,EGP 4170.50
+1042, Nour adel ,nour42@Example.com ,01110679701,CAIRO ,10/01/2026,$4170.50
 1043, khaled Ali  ,khaled43@Example.com ,01071800239,giza,27-12-26,
-1044, SARA Ali  ,sara44@Example.com ,010 9364 3900,alexandria,3-5-26,EGP 4664.50
+1044, SARA Ali  ,sara44@Example.com ,010 9364 3900,alexandria,3-5-26,$4664.50
 1044, khaled Mostafa ,,010 6400 3761,cairo,18/04/2026,
 1046, LAYLA adel ,layla46@Example.com ,010 3048 1373,Cairo,2026-11-12,"8,326"
 1047, Youssef Ali  ,youssef47@Example.com ,01023760926,giza,20-8-26,3588
@@ -50,24 +50,24 @@ id,name,email,phone,city,order_date,amount
 1049, Nour IBRAHIM ,nour49@Example.com ,010 4156 1836,CAIRO ,04/01/2026,
 1050, LAYLA Nasser ,layla50@Example.com ,01117063606,Alex,2026-06-07,1125
 1051, LAYLA Fathy ,layla51@Example.com ,01004544091,Cairo,9-6-26,
-1052, hany samir ,hany52@Example.com ,010 7204 2935,alexandria,14/08/2026,EGP 6028.50
+1052, hany samir ,hany52@Example.com ,010 7204 2935,alexandria,14/08/2026,$6028.50
 1053, Mona Mostafa ,mona53@Example.com ,01007885261,alexandria,14-2-26,
 1054, Nour IBRAHIM ,,010 7938 1444,CAIRO ,2026-03-08,
 1055, Mona Mostafa ,mona55@Example.com ,+201093516438,alexandria,2026-03-08,1747
 1056, omar  Nasser ,omar56@Example.com ,010 3103 9931,Cairo,2026-01-12,"8,717"
 1057, ahmed Ali  ,ahmed57@Example.com ,+201095305520,Cairo,21-10-26,4276
-1058, LAYLA adel ,layla58@Example.com ,01094130787,giza,22/06/2026,EGP 1761.50
+1058, LAYLA adel ,layla58@Example.com ,01094130787,giza,22/06/2026,$1761.50
 1059, khaled Ali  ,khaled59@Example.com ,010 4644 6049,giza,2026-03-21,"1,984"
 1059, omar  adel ,omar60@Example.com ,010 0626 1169,Alex,24/07/2026,7651
-1061, Mona adel ,mona61@Example.com ,+201058225428,Giza,3-10-26,EGP 1882.50
+1061, Mona adel ,mona61@Example.com ,+201058225428,Giza,3-10-26,$1882.50
 1062, Mona hassan ,mona62@Example.com ,+201096192396,Alex,16/06/2026,
-1063, Mona adel ,,01113308051,alexandria,12/02/2026,EGP 6982.50
+1063, Mona adel ,,01113308051,alexandria,12/02/2026,$6982.50
 1064, hany Fathy ,hany64@Example.com ,01112009773,CAIRO ,2026-09-15,3042
-1065, LAYLA adel ,layla65@Example.com ,01088002158,cairo,2026-02-12,EGP 8356.50
+1065, LAYLA adel ,layla65@Example.com ,01088002158,cairo,2026-02-12,$8356.50
 1066, SARA Ali  ,sara66@Example.com ,010 4231 5942,CAIRO ,2026-03-07,
 1067, Dina samir ,dina67@Example.com ,010 5503 2624,giza,20/09/2026,6274
-1068, LAYLA Nasser ,layla68@Example.com ,+201014865465,CAIRO ,18-9-26,EGP 5520.50
-1069, Dina hassan ,dina69@Example.com ,01114950032,alexandria,2026-09-10,EGP 8499.50
+1068, LAYLA Nasser ,layla68@Example.com ,+201014865465,CAIRO ,18-9-26,$5520.50
+1069, Dina hassan ,dina69@Example.com ,01114950032,alexandria,2026-09-10,$8499.50
 1070, omar  hassan ,omar70@Example.com ,01119541858,CAIRO ,01/01/2026,
 1071, Mona hassan ,mona71@Example.com ,01027112464,CAIRO ,26-4-26,
 1072, Mona hassan ,,+201006232010,Cairo,2-1-26,
@@ -78,20 +78,20 @@ id,name,email,phone,city,order_date,amount
 1077, ahmed Ali  ,ahmed77@Example.com ,+201095381613,Cairo,24/01/2026,3428
 1078, Youssef Nasser ,youssef78@Example.com ,010 3455 6405,Cairo,04/03/2026,
 1079, Youssef hassan ,youssef79@Example.com ,+201068157089,Alex,26/07/2026,1589
-1080, omar  samir ,omar80@Example.com ,010 5717 2795,alexandria,25/01/2026,EGP 4748.50
+1080, omar  samir ,omar80@Example.com ,010 5717 2795,alexandria,25/01/2026,$4748.50
 1081, Mona Ali  ,,01118155166,alexandria,2026-02-21,"4,410"
 1082, khaled IBRAHIM ,khaled82@Example.com ,010 7289 9059,CAIRO ,13/11/2026,"8,777"
 1083, Nour Nasser ,nour83@Example.com ,010 3257 3834,Alex,23-5-26,"4,840"
-1084, khaled Fathy ,khaled84@Example.com ,+201034121362,cairo,2026-04-06,EGP 4972.50
-1085, SARA samir ,sara85@Example.com ,01000663847,Cairo,2026-07-07,EGP 4314.50
-1086, hany adel ,hany86@Example.com ,01093217654,Giza,28-4-26,EGP 4071.50
-1087, hany Nasser ,hany87@Example.com ,01068250671,Alex,15-1-26,EGP 3669.50
+1084, khaled Fathy ,khaled84@Example.com ,+201034121362,cairo,2026-04-06,$4972.50
+1085, SARA samir ,sara85@Example.com ,01000663847,Cairo,2026-07-07,$4314.50
+1086, hany adel ,hany86@Example.com ,01093217654,Giza,28-4-26,$4071.50
+1087, hany Nasser ,hany87@Example.com ,01068250671,Alex,15-1-26,$3669.50
 1088, LAYLA Ali  ,layla88@Example.com ,01118378058,giza,2026-10-28,7586
 1089, Dina Fathy ,dina89@Example.com ,010 4660 0166,Alex,2026-01-21,
-1089, omar  adel ,,01112137832,Cairo,15/04/2026,EGP 4922.50
+1089, omar  adel ,,01112137832,Cairo,15/04/2026,$4922.50
 1091, Nour Fathy ,nour91@Example.com ,+201064627045,Alex,2026-04-26,
 1092, SARA Fathy ,sara92@Example.com ,01001952859,Giza,2026-05-05,"2,771"
-1093, Dina Ali  ,dina93@Example.com ,01027523682,Alex,19/03/2026,EGP 3333.50
+1093, Dina Ali  ,dina93@Example.com ,01027523682,Alex,19/03/2026,$3333.50
 1094, SARA Nasser ,sara94@Example.com ,01014632778,CAIRO ,22-2-26,
 1095, Nour IBRAHIM ,nour95@Example.com ,010 0257 9747,giza,18-10-26,"2,284"
 1096, ahmed hassan ,ahmed96@Example.com ,01115187720,Giza,20-1-26,"2,982"
@@ -100,22 +100,22 @@ id,name,email,phone,city,order_date,amount
 1099, Nour hassan ,,01119692913,alexandria,26-9-26,2949
 1100, SARA hassan ,sara100@Example.com ,01118442605,Cairo,2026-03-12,994
 1101, hany adel ,hany101@Example.com ,01069927681,alexandria,15/02/2026,7836
-1102, ahmed hassan ,ahmed102@Example.com ,+201013127049,giza,22/11/2026,EGP 3170.50
-1103, SARA samir ,sara103@Example.com ,01077400000,Cairo,21-9-26,EGP 5196.50
+1102, ahmed hassan ,ahmed102@Example.com ,+201013127049,giza,22/11/2026,$3170.50
+1103, SARA samir ,sara103@Example.com ,01077400000,Cairo,21-9-26,$5196.50
 1104, Nour hassan ,nour104@Example.com ,01117722152,Giza,11-6-26,"5,903"
 1104, Youssef hassan ,youssef105@Example.com ,01119590294,Alex,20-11-26,
 1106, omar  Nasser ,omar106@Example.com ,+201054462904,Giza,10/12/2026,
 1107, khaled Ali  ,khaled107@Example.com ,+201063349067,Alex,2026-09-18,4273
 1108, LAYLA Ali  ,,+201084857893,Giza,8-7-26,"2,285"
 1109, Dina Fathy ,dina109@Example.com ,+201030751571,cairo,13/09/2026,5273
-1110, ahmed Mostafa ,ahmed110@Example.com ,+201099344617,alexandria,2026-10-28,EGP 720.50
+1110, ahmed Mostafa ,ahmed110@Example.com ,+201099344617,alexandria,2026-10-28,$720.50
 1111, SARA hassan ,sara111@Example.com ,010 5771 9611,CAIRO ,2-1-26,
 1112, Nour IBRAHIM ,nour112@Example.com ,01032045080,CAIRO ,12-4-26,4325
 1113, LAYLA hassan ,layla113@Example.com ,010 4997 1755,CAIRO ,7-11-26,
 1114, Nour Mostafa ,nour114@Example.com ,010 0730 2319,giza,26-3-26,2389
 1115, SARA Nasser ,sara115@Example.com ,01117152530,alexandria,11/06/2026,
-1116, omar  IBRAHIM ,omar116@Example.com ,01114524715,Alex,1-5-26,EGP 2612.50
+1116, omar  IBRAHIM ,omar116@Example.com ,01114524715,Alex,1-5-26,$2612.50
 1117, Nour samir ,,01115643316,alexandria,04/05/2026,2757
-1118, khaled Fathy ,khaled118@Example.com ,+201008425606,Alex,2026-03-17,EGP 3060.50
+1118, khaled Fathy ,khaled118@Example.com ,+201008425606,Alex,2026-03-17,$3060.50
 1119, omar  IBRAHIM ,omar119@Example.com ,+201019742329,Cairo,07/10/2026,
 1119, ahmed Fathy ,ahmed120@Example.com ,+201071067243,Alex,11-5-26,"3,819"
