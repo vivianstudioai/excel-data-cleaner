@@ -1,0 +1,7 @@
+rows in                      120
+duplicate ids removed        8
+missing email (flagged)      11
+missing amount (flagged)     30
+invalid phone (flagged)      0
+rows out                     112
+saved cleaned.xlsx
